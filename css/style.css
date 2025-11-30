@@ -1,0 +1,183 @@
+.theme-light {
+    --background-image: url("../assets/images/light_bg.jpg");
+    --nav-system-gradient: linear-gradient(
+        180deg,  
+        rgba(157,213,58,1) 0%,
+        rgba(161,213,79,1) 50%,
+        rgba(128,194,23,1) 51%,
+        rgba(124,188,10,1) 100%
+    );
+    --backdrop-blur: 15px;
+    --backdrop-brightness: 90%;
+    --primary-color: black;
+}
+
+.theme-dark {
+    --background-image: url("../assets/images/dark_bg.jpg");
+    --nav-system-gradient: linear-gradient(
+        180deg,  
+        rgba(76,76,76,1) 0%,
+        rgba(89,89,89,1) 12%,
+        rgba(102,102,102,1) 25%,
+        rgba(71,71,71,1) 39%,
+        rgba(44,44,44,1) 50%,
+        rgba(0,0,0,1) 51%,
+        rgba(17,17,17,1) 60%,
+        rgba(43,43,43,1) 76%,
+        rgba(28,28,28,1) 91%,
+        rgba(19,19,19,1) 100%
+    );
+    --backdrop-blur: 15px;
+    --backdrop-brightness: 30%;
+    --primary-color: white;
+}
+
+html {
+    height: 100%;
+}
+body {
+    height: 100%;
+    margin: 0;
+    background: var(--background-image);
+    background-size: cover;
+    font-family: "Segoe UI Semilight", Tahoma, Geneva, Verdana, sans-serif, Arial, Helvetica, sans-serif;
+}
+a {
+    text-decoration: none;
+}
+h1 {
+    font-size: calc(1em + 1vmax);
+}
+
+.spacer {
+    height: 15px;
+}
+#content {
+    width: 100%;
+    max-height: 900px;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    position: absolute;
+    max-width: 700px;
+    display: flex;
+    flex-direction: column;
+}
+
+.ftg-header {
+    border-radius: 15px 15px 0 0;
+    padding: 15px;
+    padding-bottom: 15px;
+    backdrop-filter: blur(var(--backdrop-blur)) brightness(var(--backdrop-brightness));
+    display: flex;
+
+    flex: 1;
+    max-height: 10%;
+
+    border-left: 1px solid var(--primary-color);
+    border-top: 1px solid var(--primary-color);
+    border-right: 1px solid var(--primary-color);
+    border-bottom: 1px solid var(--primary-color);
+}
+.ftg-header-logo {
+    display: flex;
+    align-items: center;
+}
+.ftg-header-title {
+    display: flex;
+    color: white;
+    font-size: 36px;
+    text-shadow: 0 1px 5px var(--primary-color);
+}
+#icon {
+    max-width: 64px;
+    margin-right: 15px;
+}
+
+.ftg-nav::before {
+    /* background: linear-gradient(180deg,
+        rgb(255, 255, 255) 0%,
+        rgba(255, 255, 255, 0.5) 100%
+    ); */
+    border-radius: 20px;
+    position: absolute;
+    content: "";
+    height: 15px;
+    width: 110%;
+    top: 0px;
+    opacity: 0.3;
+}
+.ftg-nav {
+    border-left: 1px solid var(--primary-color);
+    border-right: 1px solid var(--primary-color);
+
+    position: relative;
+    background: var(--nav-system-gradient);
+    
+    flex: 1;
+    max-height: 6%;
+
+    /* border-radius: 15px; */
+    display: flex;
+    flex-wrap: nowrap;
+    overflow: hidden;
+    justify-content: center;
+    align-items: center;
+}
+
+.ftg-nav-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 100%;
+    height: 100%;
+    color: white;
+    font-size: 20px;
+    box-shadow: 0 1px 1px var(--primary-color);
+}
+.ftg-nav-button:hover {
+    backdrop-filter: brightness(80%);
+}
+
+.ftg-content {
+    display: block;
+    flex: 2;
+    padding: 15px;
+    max-height: 80%;
+    overflow-x: hidden;
+    overflow-y: scroll;
+    scrollbar-width: none;
+    color: white;
+    backdrop-filter: blur(var(--backdrop-blur)) brightness(var(--backdrop-brightness));
+
+    border-left: 1px solid var(--primary-color);
+    border-top: 1px solid var(--primary-color);
+    border-right: 1px solid var(--primary-color);
+    border-bottom: 1px solid var(--primary-color);
+}
+.ftg-content-section::before {
+    backdrop-filter: blur(10px);
+}
+.ftg-content-section {
+    align-content: center;
+}
+.head {
+    text-align: center;
+    height: fit-content;
+}
+.body {
+    height: fit-content;
+}
+
+.ftg-footer {
+    flex: 1;
+    border-radius: 0 0 15px 15px;
+    max-height: 10%;
+    color: white;
+    backdrop-filter: blur(var(--backdrop-blur)) brightness(var(--backdrop-brightness));
+    border-left: 1px solid var(--primary-color);
+    border-right: 1px solid var(--primary-color);
+    border-bottom: 1px solid var(--primary-color);
+}

@@ -1,29 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <title>FireTree Games Home</title>
-        <link rel="stylesheet" href="css/index.css">
-        <link rel="shortcut icon" href="img/FireTreeIcon.ico" type="image/x-icon">
-        <h1>FireTree Games</h1>
-        <h4>Casual and fun games!</h4>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>FireTree Games</title>
+        <link rel="stylesheet" href="css/reset.css" />
+        <link rel="stylesheet" href="css/style.css" />
+        <link rel="shortcut icon" href="assets/images/FireTreeIcon.ico" type="image/x-icon">
     </head>
-    <body>
-        <div class="topnav">
-            <a class="active" href="index.html">Home</a>
-            <a href="about.html">About</a>
-            <a href="games.html">Games</a>
-            <a href="browsergames.html">Web Games</a>                                             
-        </div>
-        <div id="mainContent">
-            <nav id="ftC">
-                <h2>Featured Content!</h2>
-                <h2><a href="web-games/doughy-dungeon/index.html">Doughy Dungeon</a></h2>
-                <p>An updated version of my Brackey's Game Jam 2025.2 entry.</p>
+    <body class="theme-light">
+        <div id="content">
+            <!-- <div class="spacer"></div> -->
+            <header class="ftg-header">
+                <div class="ftg-header-logo">
+                    <a href="" title="Return Home">
+                        <img id="icon" src="assets/images/FireTreeIcon.png" alt="FireTree Games Icon"/>
+                    </a>
+                    <span class="ftg-header-title">FireTree Games</span>
+                </div>
+            </header>
+            <nav class="ftg-nav theme-light">
+                <a href="" class="ftg-nav-button">
+                    Home
+                </a>
+                <a href="" class="ftg-nav-button">
+                    Games
+                </a>
+                <a href="" class="ftg-nav-button">
+                    About
+                </a>
             </nav>
-            <img src="img/FireTreeIcon.png" width="300" height="300" alt="FireTree Games Icon" id="home"/>
-            <h1>FireTree Games</h1>
-            <p style="text-align: center;">FireTree Games is a solo game development group focused on casual, relaxing games.</p>
+            <div class="ftg-content">
+                <div class="ftg-content-section head">
+                    <h1>Welcome to FireTree Games!</h1>
+                </div>
+                <div class="ftg-content-section body">
+                    <p>I'm still working on this new layout. So check back later please.</p>
+                </div>
+            </div>
+            <footer class="ftg-footer">
+                <button id="theme-toggle">Switch Theme</button>
+            </footer>
+            <!-- <div class="spacer"></div> -->
         </div>
-        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+        
+        <script src="js/theme_select.js"></script>
     </body>
 </html>
