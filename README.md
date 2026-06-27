@@ -1,4 +1,4 @@
-# <a href="https://firetreegames.net">firetreegames.net</a>
+# treefire33.github.io
 
-FireTree Games is just a studio name for a single guy, that's all.\
-I make games and cool web stuff and publish it here under FireTree Games.
+The original site and source for firetreegames.net \
+New source is hosted at: <a href="https://git.gay/treefire33/firetreegames">https://git.gay/treefire33/firetreegames</a>
